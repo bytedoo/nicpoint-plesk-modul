@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<module>
+    <id>nicpoint-registrar</id>
+    <name>NICPOINT.BA Registrar</name>
+    <description>Official .BA Domain Registrar integration for Plesk. Automate domain registration and lifecycle management directly from your panel.</description>
+    <version>1.0.0</version>
+    <release>1</release>
+    <vendor>BYTE d.o.o.</vendor>
+    <url>https://nicpoint.ba</url>
+    <plesk_min_version>17.8.11</plesk_min_version>
+    <categories>
+        <category>domains</category>
+    </categories>
+</module>
